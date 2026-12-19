@@ -1,4 +1,4 @@
-@'
+
 # RAGScope
 
 **RAGScope** is an automated evaluation and observability framework for Retrieval-Augmented Generation (RAG) pipelines. It uses an LLM-as-a-Judge approach (LangChain + Together AI) to score retrieved document chunks for binary relevance, computes classification metrics, and streams real-time traces to Arize Phoenix.
